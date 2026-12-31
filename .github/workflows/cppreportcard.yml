@@ -59,7 +59,7 @@ jobs:
           python3 -m unittest discover -s validation -p 'test_quality_tools.py'
       - name: Generate complete quality report
         if: ${{ !cancelled() && steps.inputs.outcome == 'success' }}
-        uses: soulteary/cppreportcard-action@8de72292324308064276a8feca167d543828d218 # v1.0.4
+        uses: soulteary/cppreportcard-action@51702ace10d47a08da82cf11357a421f5862e55b # v1.0.6
         with:
           mode: full
           config: .cppreportcard.json
